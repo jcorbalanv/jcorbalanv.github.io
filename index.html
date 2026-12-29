@@ -1,36 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Jordi Corbalan Vilaplana — Undergraduate Researcher at Stanford University, Alexander G. Ioannidis Lab, and Data Science Student.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Jordi Corbalan Vilaplana">
-  <meta property="og:description" content="Undergraduate Researcher · Stanford University · Alexander G. Ioannidis Lab. Data Science Student.">
-  <meta property="og:url" content="https://jcorbalanv.github.io/">
-  <title>Jordi Corbalan Vilaplana | Undergraduate Researcher</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=5.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta name="description" content="Jordi Corbalan Vilaplana — Undergraduate Researcher at Stanford University, Alexander G. Ioannidis Lab, and Data Science Student.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jordi Corbalan Vilaplana">
+    <meta property="og:description" content="Undergraduate Researcher · Stanford University · Alexander G. Ioannidis Lab. Data Science Student.">
+    <meta property="og:url" content="https://jcorbalanv.github.io/">
+    <title>Jordi Corbalan Vilaplana</title>
+    <script src="theme.js?v=2"></script>
+    <link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
-  <div class="page">
-    <main>
-      <p class="eyebrow">Research &amp; Data Science</p>
-      <h1>Jordi Corbalan Vilaplana</h1>
-      <div class="profile-title">
-        <p class="role">Undergraduate Researcher</p>
-        <p class="affiliation">Stanford University <span aria-hidden="true">·</span> Alexander G. Ioannidis Lab</p>
-        <p class="student">Data Science Student</p>
-      </div>
-      <p class="bio">Focused on machine learning, robust prediction, and reliable AI.</p>
-      <nav class="social-links" aria-label="Contact and profiles">
-        <a href="mailto:corbalanjor@gmail.com">Email</a>
-        <a href="https://github.com/jcorbalanv/projects" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/jordi-corbalan-vilaplana/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      </nav>
+    <header>
+        <div class="container bar">
+            <nav aria-label="Contact and profiles" class="social">
+                <a href="mailto:corbalanjor@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 6l10 7a2 2 0 0 0 2 0l10-7" fill="none" stroke="var(--bg)" stroke-width="1.5"/></svg>
+                </a>
+                <a href="https://github.com/jcorbalanv" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.05c-3.06.67-3.71-1.3-3.71-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.39-1.2.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.13-2.95-.11-.27-.49-1.39.11-2.91 0 0 .92-.3 3.03 1.13a10.5 10.5 0 0 1 5.52 0c2.1-1.43 3.03-1.13 3.03-1.13.6 1.52.22 2.64.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.16-5.03 5.43.4.34.75 1.01.75 2.04v3.03c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/jordi-corbalan-vilaplana/" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="1.5"/><g fill="var(--bg)"><circle cx="7" cy="7" r="1.7"/><path d="M5.5 10h3v9h-3zm5 0h2.9v1.2c1.7-2.7 6.1-2.1 6.1 2.4V19h-3v-5c0-2.5-3-2.5-3 .2V19h-3z"/></g></svg>
+                </a>
+            </nav>
+            <nav aria-label="Main">
+                <a href="index.html" aria-current="page">about</a>
+                <a href="research/index.html">research</a>
+                <a href="projects/index.html">projects</a>
+                <a href="assets/Jordi_Corbalan_Vilaplana_CV.pdf" target="_blank" rel="noopener">cv</a>
+                <button hidden type="button" id="theme">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="moon">
+                        <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+                    </svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="sun" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1><strong>Jordi</strong> Corbalan Vilaplana</h1>
+        <div class="bio">
+            <img class="portrait" src="F64BA813-DC27-4738-B81C-B6EF348355BE_1_105_c.jpeg" width="768" height="1024" alt="Jordi Corbalan Vilaplana">
+            <p>Hi, I’m Jordi! I’m a final-year Data Science and Engineering student at
+                <a href="https://www.upc.edu/en">UPC</a> and a Pharmacy student at the
+                <a href="https://www.ub.edu/">University of Barcelona</a>. I’m currently on exchange at
+                <a href="https://ethz.ch/en.html">ETH Zürich</a> 🇨🇭, where I’m taking master’s-level courses
+                in probabilistic AI, causality and computational neuroscience.</p>
+            <p>At <a href="https://www.stanford.edu/">Stanford’s</a> <a href="https://ioannidislab.ai/">Ioannidis Lab</a>, I work on <a href="research/index.html">machine learning for biomedical applications</a>.</p>
+            <p>I’m a co-founder of <a href="https://voltasportslab.com/">Volta Sports Lab</a>, where I’m building a platform
+                to help sports clubs and coaches automate day-to-day tasks, track player development and make
+                better decisions with data. Several clubs are already working with us to prepare for launch.</p>
+            <p>Before moving to Zürich, I spent a summer in Warsaw 🇵🇱 with
+                <a href="https://www.astrazeneca.com/">AstraZeneca</a>’s Precision Medicine and Biosamples team.
+                There, I led the development of an optimization system to automate resource allocation
+                across drug development projects.</p>
+        </div>
+        <section>
+            <h2>news</h2>
+            <dl>
+                <dt>Sep 2026</dt>
+                <dd>I started my exchange at <a href="https://ethz.ch/en.html">ETH Zürich</a> 🇨🇭.</dd>
+                <dt>May 2026</dt>
+                <dd>I received the <a href="https://www.ailylabs.com/">Aily Labs</a>–FME full-tuition merit scholarship at UPC.</dd>
+                <dt>Dec 2025</dt>
+                <dd>I joined <a href="https://www.stanford.edu/">Stanford’s</a> Department of Genetics as an undergraduate researcher.</dd>
+                <dt>Jul 2025</dt>
+                <dd>I joined <a href="https://www.astrazeneca.com/">AstraZeneca</a> in Warsaw for a summer internship 🇵🇱.</dd>
+            </dl>
+        </section>
     </main>
-    <footer>© 2026 Jordi Corbalan Vilaplana</footer>
-  </div>
+    <footer><div class="container">© 2026 Jordi Corbalan Vilaplana</div></footer>
 </body>
 </html>

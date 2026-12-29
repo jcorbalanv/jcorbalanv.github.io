@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <title>projects | Jordi Corbalan Vilaplana</title>
+    <script src="../theme.js?v=2"></script>
+    <link rel="stylesheet" href="../styles.css?v=12">
+</head>
+<body>
+    <header>
+        <div class="container bar">
+            <nav aria-label="Contact and profiles" class="social">
+                <a href="mailto:corbalanjor@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 6l10 7a2 2 0 0 0 2 0l10-7" fill="none" stroke="var(--bg)" stroke-width="1.5"/></svg>
+                </a>
+                <a href="https://github.com/jcorbalanv" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 0 0-3.5 21.43c.55.1.75-.24.75-.53v-2.05c-3.06.67-3.71-1.3-3.71-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.2 3.2.92.1-.71.39-1.2.7-1.47-2.44-.28-5.01-1.22-5.01-5.44 0-1.2.43-2.18 1.13-2.95-.11-.27-.49-1.39.11-2.91 0 0 .92-.3 3.03 1.13a10.5 10.5 0 0 1 5.52 0c2.1-1.43 3.03-1.13 3.03-1.13.6 1.52.22 2.64.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.23-2.58 5.16-5.03 5.43.4.34.75 1.01.75 2.04v3.03c0 .29.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/jordi-corbalan-vilaplana/" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="1.5"/><g fill="var(--bg)"><circle cx="7" cy="7" r="1.7"/><path d="M5.5 10h3v9h-3zm5 0h2.9v1.2c1.7-2.7 6.1-2.1 6.1 2.4V19h-3v-5c0-2.5-3-2.5-3 .2V19h-3z"/></g></svg>
+                </a>
+            </nav>
+            <nav aria-label="Main">
+                <a href="../index.html">about</a>
+                <a href="../research/index.html">research</a>
+                <a href="../projects/index.html" aria-current="page">projects</a>
+                <a href="../assets/Jordi_Corbalan_Vilaplana_CV.pdf" target="_blank" rel="noopener">cv</a>
+                <button hidden type="button" id="theme">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="moon">
+                        <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>
+                    </svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true" class="sun" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <circle cx="12" cy="12" r="4"/>
+                        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main class="container">
+        <h1 id="projects">projects</h1>
+        <p class="project-note">(pre AI slop)</p>
+        <dl>
+            <dt><a href="https://github.com/onasiscart/COVID_19_Classification_from_coughs">COVID-19 from cough recordings</a></dt>
+            <dd>Compared convolutional networks trained on log-mel spectrograms with pretrained speech
+                models for COVID-19 classification from cough audio. Adapted DistilHuBERT by fine-tuning
+                its feature projection and learning how much each hidden layer contributes to the classifier.</dd>
+
+            <dt><a href="https://github.com/jcorbalanv/rutes_i_monuments">Rutes i Monuments</a></dt>
+            <dd>Reconstructed a trail network from hikers’ GPS tracks to find routes to medieval monuments
+                in Catalonia. Clustered nearby points with k-means, connected clusters in the order hikers
+                visited them and removed redundant nodes along straight stretches of trail.</dd>
+
+            <dt><a href="https://github.com/jcorbalanv/nsf-grants-explorer">NSF Grants Explorer</a></dt>
+            <dd>Built two dashboards with Ona Siscart using Streamlit and Altair. Compared keyword frequencies
+                in the titles and abstracts of terminated and active NSF grants. Linked a US map to time
+                series and charts by research directorate to compare states with similar numbers of institutions.</dd>
+
+            <dt><a href="https://github.com/onasiscart/2D_Strip_Packing_Optimization">2D Strip Packing</a></dt>
+            <dd>Implemented three C++ algorithms to pack rectangles into the shortest possible strip of fixed
+                width. Pruned the branch-and-bound search using a lower bound on strip length and used
+                a greedy solution to seed a genetic algorithm that evolves the placement order.</dd>
+        </dl>
+        <p><a href="https://github.com/jcorbalanv/projects">More projects on GitHub</a></p>
+    </main>
+    <footer><div class="container">© 2026 Jordi Corbalan Vilaplana</div></footer>
+</body>
+</html>
